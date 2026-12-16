@@ -94,7 +94,6 @@ jobs:
       packages: read
       pull-requests: read
   static-build:
-    secrets: inherit # zizmor: ignore[secrets-inherit]
     uses: rapidsai/shared-workflows/.github/workflows/custom-job.yaml@main
     with:
       build_type: ${{ inputs.build_type || 'branch' }}
@@ -110,7 +109,6 @@ jobs:
       packages: read
       pull-requests: read
   dynamic-build:
-    secrets: inherit # zizmor: ignore[secrets-inherit]
     uses: rapidsai/shared-workflows/.github/workflows/custom-job.yaml@main
     with:
       build_type: ${{ inputs.build_type || 'branch' }}
